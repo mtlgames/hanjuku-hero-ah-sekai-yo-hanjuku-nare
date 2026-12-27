@@ -9,7 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py build/hanjuku_en.sfc --out work/qa/warp --route tools/routes/boot.txt --script tools/debug/warp.lua --var SCENE=0x35 --frames 3000 --mash 45` (SCENE = event script id; never ask the user to play to a scene)
 - Tour:     `python -X utf8 tools/debug/tour.py build/hanjuku_en.sfc --all --jobs 6 --out work/qa/tour` (sheets per script id)
 - Release:  `python -X utf8 tools/release.py` (patch + verify; never publish without the user) -> `release/hanjuku-hero-ah-sekai-yo-hanjuku-nare_en.zip` (patch + README from `docs/README_release.txt`)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 $SKILL/scripts/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/Hanjuku Hero - Ah, Sekai yo Hanjuku Nare...!! (Japan).sfc` (1 MiB LoROM; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`; copy `rom/hh.sfc` for the peek/scan tools). Reference-only earlier partial patch: `rom/ref/... (patched).sfc` (never build from it).
